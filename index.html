@@ -7,7 +7,7 @@
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>Vaultrix — Secure What Matters</title>
-  <meta name="description" content="Vaultrix is a private vault for what matters most. Coming soon from Innocentrix.">
+  <meta name="description" content="Vaultrix is a private vault for what matters most. Now on the App Store and Google Play.">
   <meta name="theme-color" content="#060d22">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="apple-touch-icon" href="assets/icon.png">
@@ -15,7 +15,7 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://vaultrixapp.in/">
   <meta property="og:title" content="Vaultrix — Secure What Matters">
-  <meta property="og:description" content="A private vault for what matters most. Coming soon.">
+  <meta property="og:description" content="A private vault for what matters most. Now on iPhone and Android.">
   <meta property="og:image" content="https://vaultrixapp.in/assets/logo.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <style>
@@ -108,6 +108,22 @@
       color: var(--muted);
       font-size: 0.95rem;
     }
+    .stores { margin-top: 2rem; display: flex; flex-wrap: wrap; gap: 0.9rem; justify-content: center; }
+    a.store {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      min-width: 12rem;
+      padding: 0.75rem 1.4rem;
+      border: 1px solid var(--line);
+      border-radius: 0.9rem;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.22), rgba(79, 107, 255, 0.16));
+      text-decoration: none;
+      line-height: 1.25;
+    }
+    .store small { color: var(--muted); font-size: 0.75rem; }
+    .store strong { font-size: 1.2rem; font-weight: 650; }
+    a.store:hover { border-color: var(--violet); }
     a {
       color: var(--text);
       text-decoration-color: var(--violet);
@@ -128,10 +144,14 @@
 <body>
   <main>
     <img class="logo" src="assets/logo.jpg" width="960" height="943" alt="Vaultrix — Secure what matters">
-    <p class="badge"><span class="dot" aria-hidden="true"></span>Coming soon</p>
+    <p class="badge"><span class="dot" aria-hidden="true"></span>Available now</p>
     <h1>The things that matter most deserve a better place to live.</h1>
     <p class="lede">Encrypted on your device, readable only by you. Built so that not even we can look inside.</p>
-    <p class="contact">Want to hear when we launch? <a href="mailto:hello@innocentrix.tech">hello@innocentrix.tech</a></p>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/in/app/id6836234045" rel="noopener"><small>Download on the</small><strong>App Store</strong></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=tech.innocentrix.vaultrix" rel="noopener"><small>Get it on</small><strong>Google Play</strong></a>
+    </div>
+    <p class="contact">Questions? <a href="mailto:hello@innocentrix.tech">hello@innocentrix.tech</a></p>
   </main>
   <footer>
     © 2026 Vaultrix · A product of <a href="https://innocentrix.tech" rel="noopener">innocentrix.tech</a>
